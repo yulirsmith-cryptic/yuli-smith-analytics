@@ -1,0 +1,60 @@
+name,state_id,year_closed,entire_hospital_closed,city,county
+Hemet Global Medical Center,106331194,2025,FALSE,Hemet,Riverside
+St. Rose Hospital,106010967,2025,FALSE,Hayward,Alameda
+Adventist Health Simi Valley,106560525,2024,FALSE,Simi Valley,Ventura
+Adventist Health Tulare,106540816,2024,FALSE,Tulare,Tulare
+Mad River Community Hospital,106121002,2024,FALSE,Arcata,Humboldt
+Montclair Hospital Medical Center,106361166,2024,FALSE,Montclair,San Bernardino
+San Gabriel Valley Medical Center,106190200,2024,FALSE,San Gabriel,Los Angeles
+Santa Paula Hospital,106560521,2024,FALSE,Santa Paula,Ventura
+Scripps Mercy Hospital - Chula Vista,106370658,2024,FALSE,Chula Vista,San Diego
+USC Verdugo Hills Hospital,106190818,2024,FALSE,Glendale,Los Angeles
+Adventist Health White Memorial Montebello,106190081,2023,FALSE,Montebello,Los Angeles
+Centinela Hospital Medical Center,106190148,2023,FALSE,Inglewood,Los Angeles
+Doctors Hospital of Manteca,106392287,2023,FALSE,Manteca,San Joaquin
+El Centro Regional Medical Center,106130699,2023,FALSE,El Centro,Imperial
+Madera Community Hospital,106201281,2023,TRUE,Madera,Madera
+Mammoth Hospital,106260011,2023,FALSE,Mammoth Lakes,Mono
+Palmdale Regional Medical Center,106196405,2023,FALSE,Palmdale,Los Angeles
+Palo Verde Hospital,106331288,2023,FALSE,Blythe,Riverside
+Palomar Medical Center Poway,106370977,2023,FALSE,Poway,San Diego
+Petaluma Valley Hospital,106491001,2023,FALSE,Petaluma,Sonoma
+San Dimas Community Hospital,106190673,2023,FALSE,San Dimas,Los Angeles
+Tri-City Medical Center,106370780,2023,FALSE,Oceanside,San Diego
+Plumas District Hospital,106320986,2022,FALSE,Quincy,Plumas
+Anaheim Global Medical Center,106301188,2021,FALSE,Anaheim,Orange
+Paradise Valley Hospital,106370759,2021,FALSE,National City,San Diego
+Providence Redwood Memorial Hospital,106121051,2021,FALSE,Fortuna,Humboldt
+Sutter Solano Medical Center,106481094,2021,FALSE,Vallejo,Solano
+Adventist Health Mendocino Coast,106231013,2020,FALSE,Fort Bragg,Mendocino
+Adventist Health St. Helena,106281078,2020,FALSE,St. Helena,Napa
+California Pacific Medical Center - Mission Bernal Campus,106384202,2020,FALSE,San Francisco,San Francisco
+Garden Grove Hospital and Medical Center,106301283,2020,FALSE,Garden Grove,Orange
+George L. Mee Memorial Hospital,106270777,2020,FALSE,King City,Monterey
+Greater El Monte Community Hospital,106190352,2020,FALSE,South El Monte,Los Angeles
+Memorial Hospital of Gardena,106190521,2020,FALSE,Gardena,Los Angeles
+Monterey Park Hospital,106190547,2020,FALSE,Monterey Park,Los Angeles
+PIH Health-Downey,106190243,2020,FALSE,Downey,Los Angeles
+Providence Little Company of Mary - San Pedro,106190680,2020,FALSE,San Pedro,Los Angeles
+Regional Medical Center of San Jose,106430705,2020,FALSE,San Jose,Santa Clara
+West Hills Hospital,106190859,2020,FALSE,West Hills,Los Angeles
+Emanate Health Foothill Presbyterian Hospital,106190298,2019,FALSE,Glendora,Los Angeles
+Los Alamitos Medical Center,106301248,2019,FALSE,Los Alamitos,Orange
+Adventist Health Feather River,106040875,2018,TRUE,Paradise,Butte
+La Palma Intercommunity Hospital,106301234,2018,FALSE,La Palma,Orange
+Pacifica Hospital of the Valley,106190696,2018,FALSE,Sun Valley,Los Angeles
+Sonoma Valley Hospital,106491076,2018,FALSE,Sonoma,Sonoma
+Pacific Alliance Medical Center,106190307,2017,TRUE,Los Angeles,Los Angeles
+College Medical Center,106190587,2016,FALSE,Long Beach,Los Angeles
+Colusa Medical Center,106060870,2016,TRUE,Colusa,Colusa
+Dameron Hospital,106390846,2016,FALSE,Stockton,San Joaquin
+Los Angeles Community Hospital,106190198,2016,FALSE,Los Angeles,Los Angeles
+Mayers Memorial Hospital,106450936,2016,FALSE,Fall River Mills,Shasta
+AHMC Seton Medical Center,106410817,2015,FALSE,Daly City,San Mateo
+Adventist Health Selma,106100793,2014,FALSE,Selma,Fresno
+Fallbrook Hospital,106370705,2014,TRUE,Fallbrook,San Diego
+Glendora Hospital,106190328,2014,FALSE,Glendora,Los Angeles
+Kaiser Permanente Hayward ,106010858,2014,TRUE,Hayward,Alameda
+Bellflower Medical Center,106190066,2013,TRUE,Bellflower,Los Angeles
+Oak Valley Hospital District,106500967,2013,FALSE,Oakdale,Stanislaus
+St. John's Hospital Camarillo,106560508,2012,FALSE,Camarillo,Ventura

@@ -1,0 +1,357 @@
+county,fips,year,payer,births
+Alameda,06001,2016,Medicaid,4558
+Alameda,06001,2016,Private Insurance,13104
+Alameda,06001,2016,Self Pay,441
+Alameda,06001,2016,Other,1449
+Alameda,06001,2016,Unknown or Not Stated,21
+Alameda,06001,2025,Medicaid,3349
+Alameda,06001,2025,Private Insurance,10615
+Alameda,06001,2025,Self Pay,248
+Alameda,06001,2025,Other,1541
+Alameda,06001,2025,Unknown or Not Stated,51
+Butte,06007,2016,Medicaid,1383
+Butte,06007,2016,Private Insurance,1038
+Butte,06007,2016,Self Pay,52
+Butte,06007,2016,Other,13
+Butte,06007,2016,Unknown or Not Stated,Suppressed
+Butte,06007,2025,Medicaid,1046
+Butte,06007,2025,Private Insurance,965
+Butte,06007,2025,Self Pay,35
+Butte,06007,2025,Other,20
+Butte,06007,2025,Unknown or Not Stated,19
+Contra Costa,06013,2016,Medicaid,2513
+Contra Costa,06013,2016,Private Insurance,9495
+Contra Costa,06013,2016,Self Pay,147
+Contra Costa,06013,2016,Other,170
+Contra Costa,06013,2016,Unknown or Not Stated,15
+Contra Costa,06013,2025,Medicaid,2940
+Contra Costa,06013,2025,Private Insurance,7460
+Contra Costa,06013,2025,Self Pay,102
+Contra Costa,06013,2025,Other,145
+Contra Costa,06013,2025,Unknown or Not Stated,21
+El Dorado,06017,2016,Medicaid,571
+El Dorado,06017,2016,Private Insurance,969
+El Dorado,06017,2016,Self Pay,40
+El Dorado,06017,2016,Other,18
+El Dorado,06017,2016,Unknown or Not Stated,Suppressed
+El Dorado,06017,2025,Medicaid,388
+El Dorado,06017,2025,Private Insurance,1062
+El Dorado,06017,2025,Self Pay,65
+El Dorado,06017,2025,Other,24
+El Dorado,06017,2025,Unknown or Not Stated,Suppressed
+Fresno,06019,2016,Medicaid,10476
+Fresno,06019,2016,Private Insurance,4381
+Fresno,06019,2016,Self Pay,161
+Fresno,06019,2016,Other,97
+Fresno,06019,2016,Unknown or Not Stated,14
+Fresno,06019,2025,Medicaid,8145
+Fresno,06019,2025,Private Insurance,4688
+Fresno,06019,2025,Self Pay,89
+Fresno,06019,2025,Other,47
+Fresno,06019,2025,Unknown or Not Stated,22
+Humboldt,06023,2016,Medicaid,615
+Humboldt,06023,2016,Private Insurance,514
+Humboldt,06023,2016,Self Pay,55
+Humboldt,06023,2016,Other,291
+Humboldt,06023,2016,Unknown or Not Stated,Suppressed
+Humboldt,06023,2025,Medicaid,606
+Humboldt,06023,2025,Private Insurance,405
+Humboldt,06023,2025,Self Pay,36
+Humboldt,06023,2025,Other,23
+Humboldt,06023,2025,Unknown or Not Stated,Suppressed
+Imperial,06025,2016,Medicaid,1785
+Imperial,06025,2016,Private Insurance,779
+Imperial,06025,2016,Self Pay,361
+Imperial,06025,2016,Other,14
+Imperial,06025,2025,Medicaid,1237
+Imperial,06025,2025,Private Insurance,605
+Imperial,06025,2025,Self Pay,109
+Imperial,06025,2025,Other,27
+Imperial,06025,2025,Unknown or Not Stated,Suppressed
+Kern,06029,2016,Medicaid,9384
+Kern,06029,2016,Private Insurance,3891
+Kern,06029,2016,Self Pay,126
+Kern,06029,2016,Other,315
+Kern,06029,2016,Unknown or Not Stated,12
+Kern,06029,2025,Medicaid,7351
+Kern,06029,2025,Private Insurance,4029
+Kern,06029,2025,Self Pay,107
+Kern,06029,2025,Other,108
+Kern,06029,2025,Unknown or Not Stated,96
+Kings,06031,2016,Medicaid,1274
+Kings,06031,2016,Private Insurance,938
+Kings,06031,2016,Self Pay,21
+Kings,06031,2016,Other,14
+Kings,06031,2016,Unknown or Not Stated,Suppressed
+Kings,06031,2025,Medicaid,1009
+Kings,06031,2025,Private Insurance,928
+Kings,06031,2025,Self Pay,11
+Kings,06031,2025,Other,48
+Los Angeles,06037,2016,Medicaid,57088
+Los Angeles,06037,2016,Private Insurance,53549
+Los Angeles,06037,2016,Self Pay,7309
+Los Angeles,06037,2016,Other,4948
+Los Angeles,06037,2016,Unknown or Not Stated,198
+Los Angeles,06037,2025,Medicaid,36828
+Los Angeles,06037,2025,Private Insurance,42718
+Los Angeles,06037,2025,Self Pay,2495
+Los Angeles,06037,2025,Other,4392
+Los Angeles,06037,2025,Unknown or Not Stated,580
+Madera,06039,2016,Medicaid,1733
+Madera,06039,2016,Private Insurance,581
+Madera,06039,2016,Self Pay,24
+Madera,06039,2016,Other,14
+Madera,06039,2016,Unknown or Not Stated,Suppressed
+Madera,06039,2025,Medicaid,1332
+Madera,06039,2025,Private Insurance,802
+Madera,06039,2025,Self Pay,22
+Madera,06039,2025,Other,Suppressed
+Madera,06039,2025,Unknown or Not Stated,Suppressed
+Marin,06041,2016,Medicaid,637
+Marin,06041,2016,Private Insurance,1563
+Marin,06041,2016,Self Pay,43
+Marin,06041,2016,Other,Suppressed
+Marin,06041,2025,Medicaid,640
+Marin,06041,2025,Private Insurance,1415
+Marin,06041,2025,Self Pay,44
+Marin,06041,2025,Other,Suppressed
+Marin,06041,2025,Unknown or Not Stated,Suppressed
+Merced,06047,2016,Medicaid,1851
+Merced,06047,2016,Private Insurance,2219
+Merced,06047,2016,Self Pay,25
+Merced,06047,2016,Other,21
+Merced,06047,2016,Unknown or Not Stated,Suppressed
+Merced,06047,2025,Medicaid,2466
+Merced,06047,2025,Private Insurance,1155
+Merced,06047,2025,Self Pay,37
+Merced,06047,2025,Other,10
+Merced,06047,2025,Unknown or Not Stated,Suppressed
+Monterey,06053,2016,Medicaid,3279
+Monterey,06053,2016,Private Insurance,1985
+Monterey,06053,2016,Self Pay,48
+Monterey,06053,2016,Other,906
+Monterey,06053,2016,Unknown or Not Stated,Suppressed
+Monterey,06053,2025,Medicaid,1422
+Monterey,06053,2025,Private Insurance,1859
+Monterey,06053,2025,Self Pay,42
+Monterey,06053,2025,Other,1745
+Monterey,06053,2025,Unknown or Not Stated,Suppressed
+Napa,06055,2016,Medicaid,546
+Napa,06055,2016,Private Insurance,815
+Napa,06055,2016,Self Pay,27
+Napa,06055,2016,Other,17
+Napa,06055,2016,Unknown or Not Stated,Suppressed
+Napa,06055,2025,Medicaid,494
+Napa,06055,2025,Private Insurance,631
+Napa,06055,2025,Self Pay,21
+Napa,06055,2025,Other,15
+Napa,06055,2025,Unknown or Not Stated,Suppressed
+Orange,06059,2016,Medicaid,11875
+Orange,06059,2016,Private Insurance,20387
+Orange,06059,2016,Self Pay,3627
+Orange,06059,2016,Other,2199
+Orange,06059,2016,Unknown or Not Stated,18
+Orange,06059,2025,Medicaid,8727
+Orange,06059,2025,Private Insurance,18894
+Orange,06059,2025,Self Pay,1641
+Orange,06059,2025,Other,532
+Orange,06059,2025,Unknown or Not Stated,97
+Placer,06061,2016,Medicaid,740
+Placer,06061,2016,Private Insurance,2789
+Placer,06061,2016,Self Pay,54
+Placer,06061,2016,Other,147
+Placer,06061,2016,Unknown or Not Stated,Suppressed
+Placer,06061,2025,Medicaid,887
+Placer,06061,2025,Private Insurance,3076
+Placer,06061,2025,Self Pay,93
+Placer,06061,2025,Other,101
+Placer,06061,2025,Unknown or Not Stated,Suppressed
+Riverside,06065,2016,Medicaid,14952
+Riverside,06065,2016,Private Insurance,13141
+Riverside,06065,2016,Self Pay,1109
+Riverside,06065,2016,Other,1437
+Riverside,06065,2016,Unknown or Not Stated,22
+Riverside,06065,2025,Medicaid,12480
+Riverside,06065,2025,Private Insurance,12547
+Riverside,06065,2025,Self Pay,712
+Riverside,06065,2025,Other,697
+Riverside,06065,2025,Unknown or Not Stated,69
+Sacramento,06067,2016,Medicaid,9216
+Sacramento,06067,2016,Private Insurance,9986
+Sacramento,06067,2016,Self Pay,138
+Sacramento,06067,2016,Other,185
+Sacramento,06067,2016,Unknown or Not Stated,63
+Sacramento,06067,2025,Medicaid,7921
+Sacramento,06067,2025,Private Insurance,9346
+Sacramento,06067,2025,Self Pay,200
+Sacramento,06067,2025,Other,194
+Sacramento,06067,2025,Unknown or Not Stated,51
+San Bernardino,06071,2016,Medicaid,16199
+San Bernardino,06071,2016,Private Insurance,12032
+San Bernardino,06071,2016,Self Pay,1617
+San Bernardino,06071,2016,Other,1158
+San Bernardino,06071,2016,Unknown or Not Stated,26
+San Bernardino,06071,2025,Medicaid,11946
+San Bernardino,06071,2025,Private Insurance,11616
+San Bernardino,06071,2025,Self Pay,498
+San Bernardino,06071,2025,Other,664
+San Bernardino,06071,2025,Unknown or Not Stated,137
+San Diego,06073,2016,Medicaid,14713
+San Diego,06073,2016,Private Insurance,20773
+San Diego,06073,2016,Self Pay,1824
+San Diego,06073,2016,Other,5381
+San Diego,06073,2016,Unknown or Not Stated,29
+San Diego,06073,2025,Medicaid,10859
+San Diego,06073,2025,Private Insurance,17990
+San Diego,06073,2025,Self Pay,1225
+San Diego,06073,2025,Other,4262
+San Diego,06073,2025,Unknown or Not Stated,428
+San Francisco,06075,2016,Medicaid,2215
+San Francisco,06075,2016,Private Insurance,6647
+San Francisco,06075,2016,Self Pay,180
+San Francisco,06075,2016,Other,Withheld
+San Francisco,06075,2016,Unknown or Not Stated,Suppressed
+San Francisco,06075,2025,Medicaid,1692
+San Francisco,06075,2025,Private Insurance,5462
+San Francisco,06075,2025,Self Pay,97
+San Francisco,06075,2025,Other,Suppressed
+San Francisco,06075,2025,Unknown or Not Stated,12
+San Joaquin,06077,2016,Medicaid,5815
+San Joaquin,06077,2016,Private Insurance,4263
+San Joaquin,06077,2016,Self Pay,81
+San Joaquin,06077,2016,Other,101
+San Joaquin,06077,2016,Unknown or Not Stated,Suppressed
+San Joaquin,06077,2025,Medicaid,4113
+San Joaquin,06077,2025,Private Insurance,5242
+San Joaquin,06077,2025,Self Pay,57
+San Joaquin,06077,2025,Other,28
+San Joaquin,06077,2025,Unknown or Not Stated,16
+San Luis Obispo,06079,2016,Medicaid,1056
+San Luis Obispo,06079,2016,Private Insurance,1386
+San Luis Obispo,06079,2016,Self Pay,79
+San Luis Obispo,06079,2016,Other,52
+San Luis Obispo,06079,2016,Unknown or Not Stated,Suppressed
+San Luis Obispo,06079,2025,Medicaid,1011
+San Luis Obispo,06079,2025,Private Insurance,1275
+San Luis Obispo,06079,2025,Self Pay,127
+San Luis Obispo,06079,2025,Other,44
+San Luis Obispo,06079,2025,Unknown or Not Stated,24
+San Mateo,06081,2016,Medicaid,2100
+San Mateo,06081,2016,Private Insurance,6740
+San Mateo,06081,2016,Self Pay,96
+San Mateo,06081,2016,Other,18
+San Mateo,06081,2016,Unknown or Not Stated,Suppressed
+San Mateo,06081,2025,Medicaid,1736
+San Mateo,06081,2025,Private Insurance,5232
+San Mateo,06081,2025,Self Pay,52
+San Mateo,06081,2025,Other,Suppressed
+San Mateo,06081,2025,Unknown or Not Stated,16
+Santa Barbara,06083,2016,Medicaid,3207
+Santa Barbara,06083,2016,Private Insurance,2025
+Santa Barbara,06083,2016,Self Pay,103
+Santa Barbara,06083,2016,Other,160
+Santa Barbara,06083,2016,Unknown or Not Stated,Suppressed
+Santa Barbara,06083,2025,Medicaid,3118
+Santa Barbara,06083,2025,Private Insurance,1885
+Santa Barbara,06083,2025,Self Pay,141
+Santa Barbara,06083,2025,Other,101
+Santa Barbara,06083,2025,Unknown or Not Stated,18
+Santa Clara,06085,2016,Medicaid,5606
+Santa Clara,06085,2016,Private Insurance,16353
+Santa Clara,06085,2016,Self Pay,517
+Santa Clara,06085,2016,Other,557
+Santa Clara,06085,2016,Unknown or Not Stated,Suppressed
+Santa Clara,06085,2025,Medicaid,4501
+Santa Clara,06085,2025,Private Insurance,12933
+Santa Clara,06085,2025,Self Pay,175
+Santa Clara,06085,2025,Other,137
+Santa Clara,06085,2025,Unknown or Not Stated,464
+Santa Cruz,06087,2016,Medicaid,1388
+Santa Cruz,06087,2016,Private Insurance,1331
+Santa Cruz,06087,2016,Self Pay,63
+Santa Cruz,06087,2016,Other,15
+Santa Cruz,06087,2016,Unknown or Not Stated,Suppressed
+Santa Cruz,06087,2025,Medicaid,938
+Santa Cruz,06087,2025,Private Insurance,1106
+Santa Cruz,06087,2025,Self Pay,61
+Santa Cruz,06087,2025,Other,20
+Santa Cruz,06087,2025,Unknown or Not Stated,48
+Shasta,06089,2016,Medicaid,1119
+Shasta,06089,2016,Private Insurance,847
+Shasta,06089,2016,Self Pay,49
+Shasta,06089,2016,Other,29
+Shasta,06089,2016,Unknown or Not Stated,Suppressed
+Shasta,06089,2025,Medicaid,887
+Shasta,06089,2025,Private Insurance,712
+Shasta,06089,2025,Self Pay,104
+Shasta,06089,2025,Other,61
+Shasta,06089,2025,Unknown or Not Stated,24
+Solano,06095,2016,Medicaid,2026
+Solano,06095,2016,Private Insurance,2808
+Solano,06095,2016,Self Pay,36
+Solano,06095,2016,Other,382
+Solano,06095,2016,Unknown or Not Stated,Suppressed
+Solano,06095,2025,Medicaid,1706
+Solano,06095,2025,Private Insurance,2617
+Solano,06095,2025,Self Pay,54
+Solano,06095,2025,Other,97
+Solano,06095,2025,Unknown or Not Stated,Suppressed
+Sonoma,06097,2016,Medicaid,1962
+Sonoma,06097,2016,Private Insurance,2867
+Sonoma,06097,2016,Self Pay,103
+Sonoma,06097,2016,Other,27
+Sonoma,06097,2016,Unknown or Not Stated,Suppressed
+Sonoma,06097,2025,Medicaid,1553
+Sonoma,06097,2025,Private Insurance,2494
+Sonoma,06097,2025,Self Pay,112
+Sonoma,06097,2025,Other,22
+Sonoma,06097,2025,Unknown or Not Stated,12
+Stanislaus,06099,2016,Medicaid,4338
+Stanislaus,06099,2016,Private Insurance,3431
+Stanislaus,06099,2016,Self Pay,60
+Stanislaus,06099,2016,Other,30
+Stanislaus,06099,2016,Unknown or Not Stated,Suppressed
+Stanislaus,06099,2025,Medicaid,2960
+Stanislaus,06099,2025,Private Insurance,3477
+Stanislaus,06099,2025,Self Pay,138
+Stanislaus,06099,2025,Other,18
+Stanislaus,06099,2025,Unknown or Not Stated,Suppressed
+Tulare,06107,2016,Medicaid,5082
+Tulare,06107,2016,Private Insurance,1927
+Tulare,06107,2016,Self Pay,50
+Tulare,06107,2016,Other,87
+Tulare,06107,2025,Medicaid,4239
+Tulare,06107,2025,Private Insurance,1797
+Tulare,06107,2025,Self Pay,62
+Tulare,06107,2025,Other,414
+Tulare,06107,2025,Unknown or Not Stated,Suppressed
+Ventura,06111,2016,Medicaid,4029
+Ventura,06111,2016,Private Insurance,5031
+Ventura,06111,2016,Self Pay,154
+Ventura,06111,2016,Other,355
+Ventura,06111,2016,Unknown or Not Stated,23
+Ventura,06111,2025,Medicaid,3053
+Ventura,06111,2025,Private Insurance,4360
+Ventura,06111,2025,Self Pay,194
+Ventura,06111,2025,Other,477
+Ventura,06111,2025,Unknown or Not Stated,62
+Yolo,06113,2016,Medicaid,954
+Yolo,06113,2016,Private Insurance,1425
+Yolo,06113,2016,Self Pay,28
+Yolo,06113,2016,Other,11
+Yolo,06113,2016,Unknown or Not Stated,Suppressed
+Yolo,06113,2025,Medicaid,724
+Yolo,06113,2025,Private Insurance,1064
+Yolo,06113,2025,Self Pay,20
+Yolo,06113,2025,Other,16
+Yolo,06113,2025,Unknown or Not Stated,Suppressed
+Unidentified Counties,06999,2016,Medicaid,5805
+Unidentified Counties,06999,2016,Private Insurance,4034
+Unidentified Counties,06999,2016,Self Pay,280
+Unidentified Counties,06999,2016,Other,373
+Unidentified Counties,06999,2016,Unknown or Not Stated,20
+Unidentified Counties,06999,2025,Medicaid,4565
+Unidentified Counties,06999,2025,Private Insurance,4165
+Unidentified Counties,06999,2025,Self Pay,254
+Unidentified Counties,06999,2025,Other,302
+Unidentified Counties,06999,2025,Unknown or Not Stated,43

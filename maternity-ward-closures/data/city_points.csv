@@ -1,0 +1,61 @@
+city,latitude,longitude,source
+Anaheim,33.83529,-117.9145,GeoNames
+Arcata,40.86652,-124.08284,GeoNames
+Bellflower,33.88168,-118.11701,GeoNames
+Blythe,33.6103,-114.59635,GeoNames
+Camarillo,34.21639,-119.0376,GeoNames
+Chula Vista,32.64005,-117.0842,GeoNames
+Colusa,39.21433,-122.00942,GeoNames
+Corona,33.87529,-117.56644,GeoNames
+Daly City,37.70577,-122.46192,GeoNames
+Downey,33.94001,-118.13257,GeoNames
+East Los Angeles,34.0239,-118.17202,GeoNames
+El Centro,32.792,-115.56305,GeoNames
+Fall River Mills,41.00461,-121.43831,GeoNames
+Fallbrook,33.37642,-117.25115,GeoNames
+Fort Bragg,39.44572,-123.80529,GeoNames
+Fortuna,40.59819,-124.15728,GeoNames
+Garden Grove,33.77391,-117.94145,GeoNames
+Gardena,33.88835,-118.30896,GeoNames
+Glendale,34.14251,-118.25508,GeoNames
+Glendora,34.13612,-117.86534,GeoNames
+Hayward,37.66882,-122.0808,GeoNames
+Hemet,33.74761,-116.97307,GeoNames
+Inglewood,33.96168,-118.35313,GeoNames
+King City,36.21274,-121.12603,GeoNames
+La Palma,33.8464,-118.04673,GeoNames
+Long Beach,33.76696,-118.18923,GeoNames
+Los Alamitos,33.80307,-118.07256,GeoNames
+Los Angeles,34.05223,-118.24368,GeoNames
+Madera,36.96134,-120.06072,GeoNames
+Mammoth Lakes,37.64855,-118.97208,GeoNames
+Manteca,37.79743,-121.21605,GeoNames
+Montclair,34.07751,-117.68978,GeoNames
+Montebello,34.00946,-118.10535,GeoNames
+Monterey Park,34.06251,-118.12285,GeoNames
+National City,32.67811,-117.0992,GeoNames
+Oakdale,37.76659,-120.84715,GeoNames
+Oceanside,33.19587,-117.37948,GeoNames
+Palmdale,34.57943,-118.11646,GeoNames
+Paradise,39.75961,-121.62192,GeoNames
+Petaluma,38.23242,-122.63665,GeoNames
+Poway,32.96282,-117.03586,GeoNames
+Quincy,39.93682,-120.94647,GeoNames
+Sacramento,38.58157,-121.4944,GeoNames
+San Dimas,34.10668,-117.80673,GeoNames
+San Francisco,37.77493,-122.41942,GeoNames
+San Gabriel,34.09611,-118.10583,GeoNames
+San Jose,37.33939,-121.89496,GeoNames
+San Pedro,33.73585,-118.29229,GeoNames
+Santa Paula,34.35417,-119.05927,GeoNames
+Selma,36.57078,-119.61208,GeoNames
+Simi Valley,34.26945,-118.78148,GeoNames
+Sonoma,38.29186,-122.45804,GeoNames
+South El Monte,34.05195,-118.04673,GeoNames
+St. Helena,38.50519,-122.47026,GeoNames
+Stockton,37.9577,-121.29078,GeoNames
+Sun Valley,34.2175,-118.3703,entered by hand: center of the Sun Valley neighborhood of Los Angeles
+Tulare,36.20773,-119.34734,GeoNames
+Vallejo,38.10409,-122.25664,GeoNames
+Watsonville,36.91023,-121.75689,GeoNames
+West Hills,34.19731,-118.64398,GeoNames

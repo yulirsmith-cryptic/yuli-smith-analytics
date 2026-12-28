@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where California stopped delivering babies</title>
+<meta name="description" content="A map of the California hospitals that have closed their maternity wards since 2012.">
+<style>
+@font-face{font-family:Figtree;src:url(data:font/woff2;base64,{{FONT}}) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light;--bg:#fbfaf8;--land:#ebe7df;--edge:#fbfaf8;--ink:#1d1a21;--muted:#645e6b;--line:#ddd8d0;--old:#6b3fa0;--new:#c4540e}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1a181d;--land:#34303a;--edge:#1a181d;--ink:#f1eef4;--muted:#aaa3b3;--line:#3f3a46;--old:#a583d8;--new:#e0762f}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1a181d;--land:#34303a;--edge:#1a181d;--ink:#f1eef4;--muted:#aaa3b3;--line:#3f3a46;--old:#a583d8;--new:#e0762f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:0 0 14px;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:24px;margin:48px 0 10px}
+p{max-width:66ch;margin:0 0 14px}
+a{color:inherit;text-underline-offset:3px}
+.ui{font-size:14px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:start;margin-top:28px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+button{font:inherit;color:var(--ink);background:none;border:1px solid var(--line);border-radius:6px;padding:7px 12px;cursor:pointer;min-height:36px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,input:focus-visible,circle:focus-visible{outline:2px solid var(--new);outline-offset:2px}
+svg{display:block;width:100%;height:auto;max-height:82vh}
+.land path{fill:var(--land);stroke:var(--edge);stroke-width:1;vector-effect:non-scaling-stroke}
+.land path:hover{stroke:var(--muted)}
+circle{cursor:pointer;stroke:var(--bg);vector-effect:non-scaling-stroke;stroke-width:1.5}
+circle.old{fill:var(--old)}circle.new{fill:var(--new)}
+circle.ann{fill:var(--bg);stroke:var(--new);stroke-width:2.5}
+circle.off{display:none}circle.on{stroke:var(--ink);stroke-width:3}
+.key{display:flex;flex-direction:column;gap:6px;margin:0 0 18px;padding:0;list-style:none}
+.key span{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+.slider{margin:0 0 20px}.slider label{display:flex;justify-content:space-between;margin-bottom:4px}
+input[type=range]{width:100%;accent-color:var(--new)}
+#card{border-top:1px solid var(--line);padding-top:16px;min-height:150px}
+#card b{display:block;font-size:17px;line-height:1.3;margin-bottom:4px}
+#card p{margin:0 0 8px;color:var(--muted)}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th,td{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:500}td:first-child{font-variant-numeric:tabular-nums}
+input[type=search]{font:inherit;width:100%;max-width:340px;padding:9px 12px;border:1px solid var(--line);border-radius:6px;background:none;color:var(--ink);margin:6px 0 12px}
+footer{margin-top:48px;color:var(--muted)}
+@media(max-width:800px){.grid{grid-template-columns:minmax(0,1fr)}main{padding-top:28px}}
+</style>
+</head>
+<body>
+<main>
+<h1>Where California stopped delivering babies</h1>
+<p>At least {{N}} California hospitals have closed their maternity wards since 2012, and {{RECENT}} of them ({{SHARE}}%) did it in 2020 or later. {{LA}} were in Los Angeles County. San Diego County, with {{SD}}, comes next. In {{WHOLE}} cases the whole hospital shut down.</p>
+<div class="grid">
+<div>
+<div class="controls ui" role="group" aria-label="Map area">
+<button data-view="all" aria-pressed="true">All of California</button>
+<button data-view="la" aria-pressed="false">Los Angeles area</button>
+<button data-view="so" aria-pressed="false">San Diego and Inland Empire</button>
+<button data-view="bay" aria-pressed="false">Bay Area</button>
+</div>
+<svg id="map" viewBox="0 0 {{W}} {{H}}" role="group" aria-label="Map of California maternity ward closures. The same information is in the table below.">
+<g class="land">{{COUNTIES}}</g><g id="dots"></g></svg>
+</div>
+<div class="ui">
+<div class="slider"><label for="yr"><span>Closed by the end of</span><strong id="yrv">2026</strong></label><input id="yr" type="range" min="2012" max="2026" value="2026"><div id="count" aria-live="polite"></div></div>
+<ul class="key"><li><span style="background:var(--old)"></span>Closed 2012 to 2019</li><li><span style="background:var(--new)"></span>Closed 2020 or later</li><li><span style="border:2.5px solid var(--new)"></span>Closure announced</li></ul>
+<div id="card" aria-live="polite"><p>Pick a dot to see the hospital.</p></div>
+</div>
+</div>
+<h2>Every closure on the map</h2>
+<input id="q" class="ui" type="search" placeholder="Search hospital, city or county" aria-label="Search the table">
+<div class="wrap"><table class="ui"><thead><tr><th>Year</th><th>Hospital</th><th>City</th><th>County</th><th>Notes</th></tr></thead><tbody id="tb"></tbody></table></div>
+<h2>About the data</h2>
+<p>Closures through August 2025 come from a <a href="https://github.com/CalMatters/maternity-closures-data">list compiled by CalMatters</a>, which counts units that closed for good, moved more than five miles away, or were suspended with no reopening date. I added two closures from 2026 and {{ANN}} more that have been announced, each linked to its source in the table. California doesn't publish an official list, so there may be closures missing, above all from late 2025 on.</p>
+<p>Closing years are approximate. Dots sit at the center of the hospital's city, not its street address. The map shows hospitals only. Birth centers and home birth midwives aren't on it.</p>
+<footer class="ui">Yuli Smith, LM, CPM, IBCLC. County outlines: U.S. Census Bureau. City locations: GeoNames.</footer>
+</main>
+<script>
+const D={{DATA}},NS="http://www.w3.org/2000/svg",$=i=>document.getElementById(i),map=$("map"),dots=$("dots");
+const W={{W}},H={{H}};
+const box=(f,p)=>{const s=D.filter(f),x=s.map(d=>d.x),y=s.map(d=>d.v),a=Math.min(...x)-p,b=Math.min(...y)-p;return[a,b,Math.max(...x)-a+p,Math.max(...y)-b+p]};
+const V={all:[0,0,W,H],la:box(d=>["Los Angeles","Orange"].includes(d.k)&&d.c!="Palmdale",12),so:box(d=>["San Diego","Riverside","San Bernardino"].includes(d.k)&&d.c!="Blythe",22),bay:box(d=>["Alameda","San Mateo","San Francisco","Santa Clara","Solano","Sonoma","Napa"].includes(d.k),18)};
+let view="all",sel=null;
+const link=u=>{const a=document.createElement("a");a.href=u;a.textContent="Source";a.rel="noopener";return a};
+const when=d=>d.s=="announced"?"Closure announced":d.w?`Closed ${d.y}, along with the whole hospital`:`Closed ${d.y}`;
+function pick(i){sel=i;const d=D[i],c=$("card");c.textContent="";const b=document.createElement("b");b.textContent=d.n;const p=document.createElement("p");p.textContent=`${d.c}, ${d.k} County`;const w=document.createElement("p");w.textContent=when(d)+".";c.append(b,p,w);if(d.t){const t=document.createElement("p");t.textContent=d.t;c.append(t)}c.append(link(d.u));draw()}
+const C=D.map((d,i)=>{const c=document.createElementNS(NS,"circle");c.setAttribute("cx",d.x);c.setAttribute("cy",d.v);c.setAttribute("tabindex",0);c.setAttribute("role","button");c.setAttribute("aria-label",`${d.n}, ${d.c}. ${when(d)}`);c.setAttribute("class",d.s=="announced"?"ann":d.y<2020?"old":"new");const t=document.createElementNS(NS,"title");t.textContent=`${d.n}, ${d.c}\n${when(d)}`;c.append(t);c.onclick=()=>pick(i);c.onkeydown=e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();pick(i)}};dots.append(c);return c});
+function draw(){const y=+$("yr").value,b=V[view];map.setAttribute("viewBox",b.join(" "));$("yrv").textContent=y;
+const r=6.5*Math.max(b[2]/W,b[3]/H);let n=0;
+D.forEach((d,i)=>{const show=d.s=="announced"?y==2026:d.y<=y;if(show&&d.s!="announced")n++;C[i].setAttribute("r",r);C[i].classList.toggle("off",!show);C[i].classList.toggle("on",i==sel)});
+$("count").textContent=`${n} closed since 2012`}
+$("yr").oninput=draw;
+document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{view=b.dataset.view;document.querySelectorAll("[data-view]").forEach(o=>o.setAttribute("aria-pressed",o==b));draw()});
+function table(){const q=$("q").value.toLowerCase(),t=$("tb");t.textContent="";[...D].reverse().filter(d=>(d.n+d.c+d.k).toLowerCase().includes(q)).forEach(d=>{const r=t.insertRow();r.insertCell().textContent=d.s=="announced"?"Announced":d.y;r.insertCell().textContent=d.n;r.insertCell().textContent=d.c;r.insertCell().textContent=d.k;const c=r.insertCell();c.textContent=[d.w?"Whole hospital closed.":"",d.t].filter(Boolean).join(" ")+" ";c.append(link(d.u))})}
+$("q").oninput=table;table();draw();
+</script>
+</body>
+</html>

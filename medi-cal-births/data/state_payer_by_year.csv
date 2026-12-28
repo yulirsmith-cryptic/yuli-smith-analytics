@@ -1,0 +1,51 @@
+state,year,payer,births
+California,2016,Medicaid,212090
+California,2016,Private Insurance,236044
+California,2016,Self Pay,19128
+California,2016,Other,21017
+California,2016,Unknown or Not Stated,548
+California,2017,Medicaid,202943
+California,2017,Private Insurance,229115
+California,2017,Self Pay,19000
+California,2017,Other,20084
+California,2017,Unknown or Not Stated,516
+California,2018,Medicaid,189747
+California,2018,Private Insurance,228317
+California,2018,Self Pay,16804
+California,2018,Other,19535
+California,2018,Unknown or Not Stated,517
+California,2019,Medicaid,178954
+California,2019,Private Insurance,228196
+California,2019,Self Pay,16329
+California,2019,Other,22322
+California,2019,Unknown or Not Stated,678
+California,2020,Medicaid,167437
+California,2020,Private Insurance,221597
+California,2020,Self Pay,9694
+California,2020,Other,20722
+California,2020,Unknown or Not Stated,809
+California,2021,Medicaid,166048
+California,2021,Private Insurance,227818
+California,2021,Self Pay,8420
+California,2021,Other,17669
+California,2021,Unknown or Not Stated,653
+California,2022,Medicaid,168963
+California,2022,Private Insurance,222240
+California,2022,Self Pay,9259
+California,2022,Other,17178
+California,2022,Unknown or Not Stated,1464
+California,2023,Medicaid,161965
+California,2023,Private Insurance,210633
+California,2023,Self Pay,10040
+California,2023,Other,15474
+California,2023,Unknown or Not Stated,1996
+California,2024,Medicaid,162193
+California,2024,Private Insurance,209025
+California,2024,Self Pay,11464
+California,2024,Other,17259
+California,2024,Unknown or Not Stated,2134
+California,2025,Medicaid,158869
+California,2025,Private Insurance,206627
+California,2025,Self Pay,9480
+California,2025,Other,16361
+California,2025,Unknown or Not Stated,2368

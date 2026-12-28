@@ -1,0 +1,5 @@
+name,year_closed,date,status,entire_hospital_closed,city,county,source
+East Los Angeles Doctors Hospital,2026,2026-01-12,closed,FALSE,East Los Angeles,Los Angeles,https://www.eladoctorshospital.com/newsroom/news/ob-unit-closure-announced/
+Corona Regional Medical Center,2026,2026-01-30,closed,FALSE,Corona,Riverside,https://iecn.com/corona-regional-to-end-labor-and-delivery/
+Mercy General Hospital,2027,2027-04-16,announced,FALSE,Sacramento,Sacramento,https://www.capradio.org/articles/2026/12/16/nurses-warn-mercy-general-birth-center-closure-could-endanger-patients/
+Watsonville Community Hospital,2027,,announced,FALSE,Watsonville,Santa Cruz,https://pajaronian.com/pvhcd-board-recommends-closure-of-labor-delivery-nicu/
