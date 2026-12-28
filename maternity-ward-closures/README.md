@@ -2,7 +2,7 @@
 
 At least 61 California hospitals have closed their maternity wards since 2012, and 41 of them (67%) did it in 2020 or later. This repo maps every one I could document. Two more have been announced: one set for April 2027 and one with no date yet.
 
-Open `index.html` for the interactive map. You can move through the years, zoom to a region, and look up any hospital in the table below it.
+Open the [interactive map](https://yulirsmith-cryptic.github.io/yuli-smith-analytics/maternity-ward-closures/index.html). You can move through the years, zoom to a region, and look up any hospital in the table below it.
 
 ![Map of closures](figures/closures_map.png)
 
